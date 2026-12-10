@@ -1,0 +1,10 @@
+*.tmp
+*.log
+*.bak
+*.key
+*.pem
+.env
+.env.*
+/private/
+Thumbs.db
+Desktop.ini
